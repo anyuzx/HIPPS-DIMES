@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22290536.svg)](https://zenodo.org/records/22290536)
+
 ![movie](https://raw.githubusercontent.com/anyuzx/HIPPS-DIMES/main/doc/source/movie.gif)
 
 [**Input uncertainty**](#accounting-for-uncertainty-in-input-data) | [**Installation**](#install) | [**Quick Start**](#quick-start) | [**API**](#api) | [**Chromatin Dynamics**](#dynamics-prediction-functionality) | [**Chromatin Mechanics**](#linear-mechanical-response)
